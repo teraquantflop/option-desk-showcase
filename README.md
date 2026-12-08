@@ -12,7 +12,7 @@ The app sits on top of a small fleet of pay-per-call data services that use the 
 
 - **Demand history:** the East-West demand gap across PJM subregions, with a trailing 90-day P10–P90 band for each hour block, so you can see at a glance when the grid is unusually lopsided.
 - **Tail odds:** how often load surprises reach 3 and 6 standard deviations, compared with what a normal distribution would predict. It runs in shadow mode, checked against what actually happened, and clearly says when the feed is stale instead of showing old numbers.
-- **Load TV:** a daily automated video briefing on grid conditions. The presenters are generated with Grok Imagine, with live load, surprise and weather overlays from public data.
+- **Load TV:** a video briefing on grid conditions, in two forms. In the app, the Grok API generates a clip on demand from the latest data, for the most timely view possible. A longer narrated episode is also published periodically on YouTube. The presenters are generated with Grok Imagine, with load, surprise and weather overlays from public data.
 
 ## Built with Grok
 
