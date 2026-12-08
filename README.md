@@ -2,7 +2,7 @@
 
 Option Desk is a mobile and web app for US wholesale power markets, built with Grok. It turns free public grid data (EIA-930 demand and interchange, NOAA/NWS weather) into plain-language views of load, weather and tail risk for the PJM market.
 
-The app sits on top of a small fleet of pay-per-call data services that use the x402 protocol, so AI agents can pay a few cents in USDC for the same data the app shows.
+The app sits on top of a small fleet of pay-per-call data services that use the x402 protocol, so AI agents can pay per call in USDC for the same data the app shows.
 
 ## Screens
 
