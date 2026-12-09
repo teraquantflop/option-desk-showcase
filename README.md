@@ -28,6 +28,8 @@ Grok Bot agents also watch how AI agents find and use the services, and keep imp
 - **Information mass:** attention is measured as a quantity in its own right, including how fast it moves (velocity) and how much it varies (volatility). Traffic to a surface rises, peaks and then decays to a lasting residue. This shape is measured by time to peak, peak height, decay half-life and residual uplift, alongside burst ratio and volatility.
 - **Cascaded loops:** several loops run on different independent variables and cycle times. The fast loop follows agent and crawler reads of the discovery and MCP surfaces, over days. The medium loop follows 402 payment challenges, over one to two weeks. The slow loop follows on-chain payments, over two to four weeks. Attention serves as a fourth tuning signal. Together they tailor MCP and metadata rotations to optimize x402 scoring and discovery without affecting system technical performance or analytics accuracy. Changes are wording-only: pricing, routes, payment logic and models are never touched, and each iteration is re-registered on x402scan.
 
+**White paper:** [Extremum-Seeking Control in Attention Space](whitepaper/README.md) ([PDF](whitepaper/esc-information-mass.pdf)), a hypothesis paper; all charts are illustrative.
+
 All figures come from public data. Descriptive statistics only, not a forecast or trading advice.
 
 The application and service source code is private. This repository is a showcase only.
